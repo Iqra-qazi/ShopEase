@@ -1,44 +1,4 @@
-/* #card img{
-    height:100px ;
-    width: 100px;
-    object-fit: contain;
-}
-#card{
-    display: flex;
-} */
- /* #card {
-  border: none;
-  border-radius: 12px;
-  overflow: hidden;
-  transition: 0.3s ease;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}
 
-#card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-}
-
-#card img {
-  height: 200px;
-  width: 100%;
-  object-fit: contain;
-  padding: 10px;
-}
-
-#card-body {
-  text-align: center;
-}
-
-#card-title {
-  font-size: 14px;
-  font-weight: 600;
-} */
-
-/* #card-text {
-  color: green;
-  font-weight: bold;
-} */
  .product-card {
   border: none;
   border-radius: 12px;
